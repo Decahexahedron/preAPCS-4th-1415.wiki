@@ -1,1 +1,1 @@
-me gusta
+what is this footer even used for
