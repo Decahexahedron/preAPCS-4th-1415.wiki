@@ -1,0 +1,2 @@
+Today we will make algorithmic art in Processing. What algorithmic art might you make? 
+Well, I'm not super sure how to do it, so I don't know what my limitations are, but I'd like to do a cat, or that cool line curve you can do with y=-6x+6, y=-5/2x+5, y=-4/3x+4, and so on.
