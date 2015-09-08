@@ -1,0 +1,2 @@
+What is version control and what is it good for?
+Version control (I think) is a way (through Github) to update files locally and on Github, so everyone working on a project can have the same, updated version (like with Google Drive).
